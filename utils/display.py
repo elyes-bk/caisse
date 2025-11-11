@@ -33,10 +33,10 @@ def display_ticket(nom_boutique:str, produit:str, quantite_achete:int, prix_tva:
 
 
 def display_type(nom_boutique:str, produit:str, prix_unitaire:float, quantite:int, tva:float, compte_client:int, compte_boutique:int) -> None:
-    print(f"Type de {nom_boutique} est {type(nom_boutique)}")
-    print(f"Type de {produit} est {type(produit)}")
-    print(f"Type de {prix_unitaire} est {type(prix_unitaire)}")
-    print(f"Type de {quantite} est {type(quantite)}")
-    print(f"Type de {tva} est {type(tva)}")
-    print(f"Type de {compte_client} est {type(compte_client)}")
-    print(f"Type de {compte_boutique} est {type(compte_boutique)}")
+    print(f"Type de 'nom_boutique' est {type(nom_boutique)}")
+    print(f"Type de 'produit' est {type(produit)}")
+    print(f"Type de 'prix_unitaire' est {type(prix_unitaire)}")
+    print(f"Type de 'quantite' est {type(quantite)}")
+    print(f"Type de 'tva' est {type(tva)}")
+    print(f"Type de 'compte_client' est {type(compte_client)}")
+    print(f"Type de 'compte_boutique' est {type(compte_boutique)}")

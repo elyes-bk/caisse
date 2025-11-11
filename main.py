@@ -39,13 +39,18 @@ def main():
     #verifie si la quantité est valide
     if choice < 0 or choice > quantite_stock:
         return
-    
-    #calcule quantite stock
-    quantite_stock = calcule_stock(quantite_stock,choice)
-    display_stock(quantite_stock,prix_ttc)
 
     #calcule prix achat client ttc, ht et tva
     prix_final_ht,prix_final_ttc,tva_final = calcule_total(prix_unitaire,prix_ttc,choice)
+
+    if prix_final_ttc > compte_client:
+        print(f"Vous n'avez pas assez pour acheter {choice} paires de {produit}")
+        print(f"{quantite_stock} en stock")
+        return
+
+    #calcule quantite stock
+    quantite_stock = calcule_stock(quantite_stock,choice)
+    display_stock(quantite_stock,prix_ttc)
 
     #debiter compte client
     compte_client= compte_client - prix_final_ttc

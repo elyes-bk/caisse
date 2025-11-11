@@ -8,7 +8,7 @@ def calcule_ttc(prix_unitaire:float, tva:float) ->float:
 def calcule_total(prix_unitaire:float, prix_ttc:float,quantite:int)->float:
     sommes_ht:float=prix_unitaire*quantite
     sommes_ttc:float = prix_ttc * quantite
-    sommes_tva:float = sommes_ht - sommes_ttc
+    sommes_tva:float = sommes_ttc - sommes_ht
     return round(sommes_ht,2), round(sommes_ttc,2), round(sommes_tva,2)
     
 #maj stock
